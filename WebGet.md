@@ -1,0 +1,1 @@
+WebGet is a command-line tool to download files from the Web. It is written in R, a static programming language. WebGet is an alternative to using the browser to download files by clicking HTML links.
